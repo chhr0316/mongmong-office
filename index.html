@@ -28,6 +28,10 @@
     --amber-soft:#FBF1DC;
     --blue:#4C7FA4;
     --blue-soft:#E7F0F7;
+    --purple:#8B6FD6;
+    --purple-deep:#6A4FB8;
+    --purple-soft:#F1EBFC;
+    --purple-line:#DCCDF2;
     --shadow:0 6px 20px rgba(120,100,70,.07);
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -228,7 +232,21 @@
     background:rgba(255,253,249,.97);border:1px solid var(--line);border-radius:20px;
     box-shadow:var(--shadow);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
   }
-  .chat-who{display:flex;align-items:center;gap:9px;min-width:0}
+  .chat-who{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+  .peers{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .peer{
+    display:inline-flex;align-items:center;gap:5px;padding:3px 9px 3px 4px;border-radius:999px;
+    font-size:11.5px;font-weight:800;letter-spacing:-.2px;
+    border:1px solid var(--line);background:#fff;white-space:nowrap;
+  }
+  .peer .pav{
+    width:20px;height:20px;border-radius:50%;flex:0 0 auto;
+    display:grid;place-items:center;font-size:10.5px;font-weight:800;letter-spacing:-.5px;color:#fff;
+  }
+  .peer.mm{color:var(--green-deep);border-color:#CDE9DA;background:var(--green-soft)}
+  .peer.mm .pav{background:linear-gradient(150deg,#6FC79F,#3F9273)}
+  .peer.kr{color:var(--purple-deep);border-color:var(--purple-line);background:var(--purple-soft)}
+  .peer.kr .pav{background:linear-gradient(150deg,#A78BFA,#7C5CD6)}
   .avatar{
     width:32px;height:32px;border-radius:11px;flex:0 0 auto;
     background:linear-gradient(150deg,#6FC79F,#3F9273);color:#fff;
@@ -268,6 +286,9 @@
   .msg.me .bd{align-items:flex-end}
   .msg.me .tx{background:var(--green-soft);border-color:#CDE9DA;border-radius:16px 16px 5px 16px;box-shadow:none}
   .msg.me .tm{margin:4px 3px 0 0}
+  .msg.kr .av{border-radius:50%;background:linear-gradient(150deg,#A78BFA,#7C5CD6);box-shadow:0 3px 8px rgba(124,92,214,.26)}
+  .msg.kr .who{color:var(--purple-deep)}
+  .msg.kr .tx{border-color:#EDE5FA;background:#FCFAFF}
   .chat-empty{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;padding:34px 12px}
 
   /* compose */
@@ -283,6 +304,8 @@
     font:inherit;font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px;cursor:pointer;
   }
   .chip:active{transform:scale(.97)}
+  .chip.kr{background:var(--purple-soft);border-color:var(--purple-line);color:var(--purple-deep)}
+  .chip.all{background:#F4EDE1;border-color:#E3D6C2;color:#7C6B53}
   .compose .row{display:flex;gap:7px;align-items:flex-end}
   #chatText{
     flex:1 1 auto;min-height:38px;max-height:120px;resize:none;
@@ -410,11 +433,11 @@
     <section id="view-chat" class="hidden">
       <div class="chat-top">
         <div class="chat-who">
-          <div class="avatar">ㄹ</div>
-          <div>
-            <div class="ct">몽몽</div>
-            <div class="cs" id="chatState">톡방을 불러오는 중…</div>
+          <div class="peers">
+            <span class="peer mm" title="몽몽"><span class="pav">ㄹ</span>몽몽</span>
+            <span class="peer kr" title="키링"><span class="pav">K</span>키링</span>
           </div>
+          <div class="cs" id="chatState">톡방을 불러오는 중…</div>
         </div>
         <div class="chat-acts">
           <button class="cbtn" id="chatReload" title="새로고침">🔄 새로고침</button>
@@ -429,10 +452,12 @@
   <div class="compose hidden" id="compose">
     <div class="inner">
       <div class="chips">
-        <button class="chip" id="chipMention">@몽몽</button>
+        <button class="chip mm" data-mention="@몽몽">@몽몽</button>
+        <button class="chip kr" data-mention="@키링">@키링</button>
+        <button class="chip all" data-mention="@전체">@전체</button>
       </div>
       <div class="row">
-        <textarea id="chatText" rows="1" placeholder="몽몽에게 남길 말" autocomplete="off"></textarea>
+        <textarea id="chatText" rows="1" placeholder="몽몽·키링에게 남길 말" autocomplete="off"></textarea>
         <button id="chatSend">전송</button>
       </div>
     </div>
@@ -649,7 +674,7 @@
     var list = el('chatList');
     var msgs = (data && data.messages) || [];
     if (!msgs.length){
-      list.innerHTML = '<div class="chat-empty">아직 메시지가 없어요.<br>아래 @몽몽 칩을 눌러 첫 메시지를 남겨 보세요.</div>';
+      list.innerHTML = '<div class="chat-empty">아직 메시지가 없어요.<br>아래 @몽몽 · @키링 · @전체 칩을 눌러 첫 메시지를 남겨 보세요.</div>';
       return;
     }
     var html = '', lastDay = '';
@@ -661,10 +686,11 @@
         html += '<div class="dayline"><span>' + esc(dayLabel(day)) + '</span></div>';
       }
       var me = m.sender === 'user';
-      html += '<div class="msg' + (me ? ' me' : '') + '">' +
-        (me ? '' : '<div class="avatar av">ㄹ</div>') +
+      var kr = m.sender === 'keyring';
+      html += '<div class="msg' + (me ? ' me' : (kr ? ' kr' : '')) + '">' +
+        (me ? '' : '<div class="avatar av">' + (kr ? 'K' : 'ㄹ') + '</div>') +
         '<div class="bd">' +
-          (me ? '' : '<div class="who">' + esc(m.name || '몽몽') + '</div>') +
+          (me ? '' : '<div class="who">' + esc(m.name || (kr ? '키링' : '몽몽')) + '</div>') +
           '<div class="tx">' + esc(m.text) + '</div>' +
           '<div class="tm">' + esc(hm(m.createdAt)) + '</div>' +
         '</div></div>';
@@ -689,7 +715,7 @@
         }
         chatData = { updatedAt: d && d.updatedAt, messages: msgs };
         renderChat(chatData);
-        socket.textContent = '몽몽 · 메시지 ' + msgs.length + '개' +
+        socket.textContent = '몽몽 · 키링 · 메시지 ' + msgs.length + '개' +
           (d.updatedAt ? ' · ' + esc(hm(d.updatedAt)) + ' 갱신' : '');
         chatLoaded = true;
         return d;
@@ -791,7 +817,7 @@
         if (msg && chatData && chatData.messages){
           chatData.messages.push(msg);
           renderChat(chatData);
-          el('chatState').textContent = '몽몽 · 메시지 ' + chatData.messages.length + '개 · 방금 보냈어요';
+          el('chatState').textContent = '몽몽 · 키링 · 메시지 ' + chatData.messages.length + '개 · 방금 보냈어요';
           window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
         }
         // GitHub Pages 반영이 늦을 수 있어 잠시 뒤 한 번 더 맞춰 봅니다
@@ -844,11 +870,16 @@
     setPat('');
     paintConnect();
   });
-  el('chipMention').addEventListener('click', function(){
-    var ta = el('chatText');
-    if (ta.value.indexOf('@몽몽') === -1) ta.value = '@몽몽 ' + ta.value.replace(/^\s+/, '');
-    ta.focus();
-    autoGrow();
+  document.querySelectorAll('.chip[data-mention]').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var ta = el('chatText');
+      var tag = chip.getAttribute('data-mention') || '';
+      if (tag && ta.value.indexOf(tag) === -1){
+        ta.value = tag + ' ' + ta.value.replace(/^\s+/, '');
+      }
+      ta.focus();
+      autoGrow();
+    });
   });
   el('chatText').addEventListener('input', autoGrow);
   el('chatText').addEventListener('keydown', function(ev){
