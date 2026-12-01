@@ -247,7 +247,10 @@
   .cbtn:active{transform:scale(.97)}
   .cbtn.on{color:var(--green-deep);border-color:#CDE9DA;background:var(--green-soft)}
 
-  .chat-list{padding:14px 0 8px;min-height:calc(100dvh - 340px)}
+  .chat-list{
+    padding:14px 0 8px;min-height:calc(100dvh - 320px);
+    display:flex;flex-direction:column;justify-content:flex-end;
+  }
   .dayline{display:flex;justify-content:center;margin:4px 0 14px}
   .dayline span{font-size:10px;font-weight:800;color:var(--muted);background:#F3ECE0;padding:4px 10px;border-radius:999px}
   .msg{display:flex;gap:8px;margin-bottom:12px;align-items:flex-start}
