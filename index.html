@@ -459,12 +459,19 @@
   });
 
   /* ---------- boot ---------- */
+  var RAW_FALLBACK = 'https://raw.githubusercontent.com/chhr0316/mongmong-office/main/status.json';
+  function getJSON(url){
+    return fetch(url, { cache: 'no-store' }).then(function(r){
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    });
+  }
   function fail(){
     el('bubble').textContent = '현황을 불러오지 못했어요';
     el('homeFoot').textContent = '잠시 뒤 다시 열어 주세요 (status.json 연결 확인)';
   }
-  fetch('status.json?t=' + Date.now(), { cache: 'no-store' })
-    .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  getJSON('status.json?t=' + Date.now())
+    .catch(function(){ return getJSON(RAW_FALLBACK + '?t=' + Date.now()); })
     .then(function(d){
       DATA = d;
       renderHome(d); renderPlan(d); renderChecks(d);
