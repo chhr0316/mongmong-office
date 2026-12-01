@@ -1,5 +1,5 @@
-/* 몽몽 비서실 service worker — 앱 껍데기만 캐시하고 status.json 은 항상 새로 받아요 */
-const VERSION = 'mongmong-v2';
+/* 몽몽 비서실 service worker — 앱 껍데기만 캐시하고 status.json · chat.json 은 항상 새로 받아요 */
+const VERSION = 'mongmong-v3';
 const CORE = [
   './',
   './index.html',
@@ -44,13 +44,15 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  // 현황 데이터는 네트워크 우선(항상 최신), 실패할 때만 캐시
-  if (url.pathname.endsWith('/status.json') || url.pathname.endsWith('status.json')) {
+  // 현황·톡방 데이터는 네트워크 우선(항상 최신), 실패할 때만 캐시
+  if (/\.(status|chat)\.json$/.test(url.pathname)) {
     e.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-store' })
         .then((res) => {
-          const copy = res.clone();
-          caches.open(VERSION).then((c) => c.put(req, copy)).catch(() => {});
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(VERSION).then((c) => c.put(req, copy)).catch(() => {});
+          }
           return res;
         })
         .catch(() => caches.match(req))
