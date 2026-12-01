@@ -604,6 +604,7 @@
   var CHAT_RAW = 'https://raw.githubusercontent.com/chhr0316/mongmong-office/main/chat.json';
   var GH_API = 'https://api.github.com/repos/chhr0316/mongmong-office/contents/chat.json';
   var chatLoaded = false;
+  var chatData = null;
 
   function pat(){ try { return localStorage.getItem(CHAT_PAT) || ''; } catch(e){ return ''; } }
   function setPat(v){
@@ -680,7 +681,14 @@
       .then(function(d){
         var msgs = (d && d.messages) || [];
         if (!Array.isArray(msgs)) throw new Error('bad chat.json');
-        renderChat(d);
+        // 방금 보낸 메시지가 서버에 아직 안 보이면 화면에서 잃지 않게 합칩니다
+        if (chatData && Array.isArray(chatData.messages)){
+          var known = {};
+          msgs.forEach(function(m){ known[m.id] = 1; });
+          chatData.messages.forEach(function(m){ if (!known[m.id]) msgs.push(m); });
+        }
+        chatData = { updatedAt: d && d.updatedAt, messages: msgs };
+        renderChat(chatData);
         socket.textContent = '몽몽 · 메시지 ' + msgs.length + '개' +
           (d.updatedAt ? ' · ' + esc(hm(d.updatedAt)) + ' 갱신' : '');
         chatLoaded = true;
@@ -722,6 +730,7 @@
     var tk = pat();
     if (!tk) return Promise.reject(new Error('no-token'));
     var tries = 0;
+    var newMsg = null;
     function once(){
       tries += 1;
       return fetch(GH_API, { headers: ghHeaders(tk), cache: 'no-store' })
@@ -735,7 +744,8 @@
           var cur = JSON.parse(b64dec(f.content));
           var k = kst(new Date());
           cur.messages = cur.messages || [];
-          cur.messages.push({ id: newMsgId(), sender: 'user', name: '나', text: text, createdAt: k.iso });
+          newMsg = { id: newMsgId(), sender: 'user', name: '나', text: text, createdAt: k.iso };
+          cur.messages.push(newMsg);
           cur.updatedAt = k.iso;
           return fetch(GH_API, {
             method: 'PUT',
@@ -751,7 +761,7 @@
         })
         .then(function(r){
           if (r.status === 409 && tries < 3) return once();
-          if (r.ok) return r.json();
+          if (r.ok) return r.json().then(function(){ return newMsg; });
           return r.json().then(function(e){
             throw new Error(e && e.message ? e.message : ('HTTP ' + r.status));
           }, function(){ throw new Error('HTTP ' + r.status); });
@@ -775,7 +785,19 @@
     btn.textContent = '전송 중';
     el('chatState').textContent = '보내는 중…';
     pushMessage(text)
-      .then(function(){ ta.value = ''; autoGrow(); return loadChat(); })
+      .then(function(msg){
+        ta.value = '';
+        autoGrow();
+        if (msg && chatData && chatData.messages){
+          chatData.messages.push(msg);
+          renderChat(chatData);
+          el('chatState').textContent = '몽몽 · 메시지 ' + chatData.messages.length + '개 · 방금 보냈어요';
+          window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        }
+        // GitHub Pages 반영이 늦을 수 있어 잠시 뒤 한 번 더 맞춰 봅니다
+        setTimeout(function(){ loadChat(); }, 4000);
+        return msg;
+      })
       .catch(function(e){
         if (e.message === 'token'){
           openSheet();

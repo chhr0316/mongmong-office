@@ -46,16 +46,17 @@ self.addEventListener('fetch', (e) => {
 
   // 현황·톡방 데이터는 네트워크 우선(항상 최신), 실패할 때만 캐시
   if (/\.(status|chat)\.json$/.test(url.pathname)) {
+    const cacheKey = new Request(url.origin + url.pathname);
     e.respondWith(
       fetch(req, { cache: 'no-store' })
         .then((res) => {
           if (res.ok) {
             const copy = res.clone();
-            caches.open(VERSION).then((c) => c.put(req, copy)).catch(() => {});
+            caches.open(VERSION).then((c) => c.put(cacheKey, copy)).catch(() => {});
           }
           return res;
         })
-        .catch(() => caches.match(req))
+        .catch(() => caches.match(cacheKey))
     );
     return;
   }
