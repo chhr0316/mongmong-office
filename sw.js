@@ -1,5 +1,5 @@
 /* 몽몽 비서실 service worker — 앱 껍데기만 캐시하고 status.json · chat.json 은 항상 새로 받아요 */
-const VERSION = 'mongmong-v3';
+const VERSION = 'mongmong-v4';
 const CORE = [
   './',
   './index.html',
@@ -45,7 +45,7 @@ self.addEventListener('fetch', (e) => {
   }
 
   // 현황·톡방 데이터는 네트워크 우선(항상 최신), 실패할 때만 캐시
-  if (/\.(status|chat)\.json$/.test(url.pathname)) {
+  if (/\.(status|chat|salim|contests|campaigns)\.json$/.test(url.pathname)) {
     const cacheKey = new Request(url.origin + url.pathname);
     e.respondWith(
       fetch(req, { cache: 'no-store' })
