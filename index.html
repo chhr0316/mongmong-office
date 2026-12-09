@@ -908,7 +908,7 @@
         '<span class="mm-o">' + esc(it.org) + ' <em>· ' + esc(it.kind) + '</em></span>' +
         '<span class="mm-p"><span>경품</span>' + esc(it.prize || '—') + '</span>' +
         '<span class="mm-m">' + meta.map(esc).join(' · ') + warn + '</span>' +
-        '<span class="mm-more">자세히</span>' +
+        '<span class="mm-more" aria-hidden="true">자세히</span>' +
       '</button>' +
       '<div class="mm-body"><div class="mm-rule"></div>' +
         '<dl class="mm-rows">' +
@@ -988,7 +988,7 @@
           '<span><span class="dl">발표</span><span class="dv mm-dv ' + da.cls + '">' + da.text + '</span></span>' +
           '<span><span class="dl">후기</span><span class="dv mm-dv ' + dr.cls + '">' + dr.text + '</span></span>' +
         '</span>' +
-        '<span class="mm-more">자세히</span>' +
+        '<span class="mm-more" aria-hidden="true">자세히</span>' +
       '</button>' +
       '<div class="mm-body"><div class="mm-rule"></div>' +
         (c.note ? '<p class="mm-note2">' + esc(c.note) + '</p>' : '') +
