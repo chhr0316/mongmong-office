@@ -247,6 +247,10 @@
   .peer.mm .pav{background:linear-gradient(150deg,#6FC79F,#3F9273)}
   .peer.kr{color:var(--purple-deep);border-color:var(--purple-line);background:var(--purple-soft)}
   .peer.kr .pav{background:linear-gradient(150deg,#A78BFA,#7C5CD6)}
+  .peer.vv{color:#1D4ED8;border-color:#BFDBFE;background:#EFF6FF}
+  .peer.vv .pav{background:linear-gradient(150deg,#60A5FA,#2563EB)}
+  .peer.ms{color:#BE185D;border-color:#FBCFE8;background:#FDF2F8}
+  .peer.ms .pav{background:linear-gradient(150deg,#F472B6,#DB2777)}
   .avatar{
     width:32px;height:32px;border-radius:11px;flex:0 0 auto;
     background:linear-gradient(150deg,#6FC79F,#3F9273);color:#fff;
@@ -289,6 +293,12 @@
   .msg.kr .av{border-radius:50%;background:linear-gradient(150deg,#A78BFA,#7C5CD6);box-shadow:0 3px 8px rgba(124,92,214,.26)}
   .msg.kr .who{color:var(--purple-deep)}
   .msg.kr .tx{border-color:#EDE5FA;background:#FCFAFF}
+  .msg.vv .av{border-radius:50%;background:linear-gradient(150deg,#60A5FA,#2563EB);box-shadow:0 3px 8px rgba(37,99,235,.26)}
+  .msg.vv .who{color:#1D4ED8}
+  .msg.vv .tx{border-color:#DBEAFE;background:#F8FAFF}
+  .msg.ms .av{border-radius:50%;background:linear-gradient(150deg,#F472B6,#DB2777);box-shadow:0 3px 8px rgba(219,39,119,.26)}
+  .msg.ms .who{color:#BE185D}
+  .msg.ms .tx{border-color:#FCE7F3;background:#FFF9FC}
   .chat-empty{text-align:center;color:var(--muted);font-size:12px;line-height:1.7;padding:34px 12px}
 
   /* compose */
@@ -305,6 +315,8 @@
   }
   .chip:active{transform:scale(.97)}
   .chip.kr{background:var(--purple-soft);border-color:var(--purple-line);color:var(--purple-deep)}
+  .chip.vv{background:#EFF6FF;border-color:#BFDBFE;color:#1D4ED8}
+  .chip.ms{background:#FDF2F8;border-color:#FBCFE8;color:#BE185D}
   .chip.all{background:#F4EDE1;border-color:#E3D6C2;color:#7C6B53}
   .compose .row{display:flex;gap:7px;align-items:flex-end}
   #chatText{
@@ -569,6 +581,8 @@
           <div class="peers">
             <span class="peer mm" title="몽몽"><span class="pav">ㄹ</span>몽몽</span>
             <span class="peer kr" title="키링"><span class="pav">K</span>키링</span>
+            <span class="peer vv" title="브이"><span class="pav">V</span>브이</span>
+            <span class="peer ms" title="뮤즈"><span class="pav">M</span>뮤즈</span>
           </div>
           <div class="cs" id="chatState">톡방을 불러오는 중…</div>
         </div>
@@ -587,10 +601,12 @@
       <div class="chips">
         <button class="chip mm" data-mention="@몽몽">@몽몽</button>
         <button class="chip kr" data-mention="@키링">@키링</button>
+        <button class="chip vv" data-mention="@브이">@브이</button>
+        <button class="chip ms" data-mention="@뮤즈">@뮤즈</button>
         <button class="chip all" data-mention="@전체">@전체</button>
       </div>
       <div class="row">
-        <textarea id="chatText" rows="1" placeholder="몽몽·키링에게 남길 말" autocomplete="off"></textarea>
+        <textarea id="chatText" rows="1" placeholder="몽몽·키링·브이·뮤즈에게 남길 말" autocomplete="off"></textarea>
         <button id="chatSend">전송</button>
       </div>
     </div>
@@ -1129,7 +1145,7 @@
     var list = el('chatList');
     var msgs = (data && data.messages) || [];
     if (!msgs.length){
-      list.innerHTML = '<div class="chat-empty">아직 메시지가 없어요.<br>아래 @몽몽 · @키링 · @전체 칩을 눌러 첫 메시지를 남겨 보세요.</div>';
+      list.innerHTML = '<div class="chat-empty">아직 메시지가 없어요.<br>아래 @몽몽 · @키링 · @브이 · @뮤즈 · @전체 칩을 눌러 첫 메시지를 남겨 보세요.</div>';
       return;
     }
     var html = '', lastDay = '';
@@ -1142,10 +1158,15 @@
       }
       var me = m.sender === 'user';
       var kr = m.sender === 'keyring';
-      html += '<div class="msg' + (me ? ' me' : (kr ? ' kr' : '')) + '">' +
-        (me ? '' : '<div class="avatar av">' + (kr ? 'K' : 'ㄹ') + '</div>') +
+      var vv = m.sender === 'v';
+      var ms = m.sender === 'muse';
+      var roleCls = me ? ' me' : (kr ? ' kr' : (vv ? ' vv' : (ms ? ' ms' : '')));
+      var avCh = kr ? 'K' : (vv ? 'V' : (ms ? 'M' : 'ㄹ'));
+      var defWho = kr ? '키링' : (vv ? '브이' : (ms ? '뮤즈' : '몽몽'));
+      html += '<div class="msg' + roleCls + '">' +
+        (me ? '' : '<div class="avatar av">' + avCh + '</div>') +
         '<div class="bd">' +
-          (me ? '' : '<div class="who">' + esc(m.name || (kr ? '키링' : '몽몽')) + '</div>') +
+          (me ? '' : '<div class="who">' + esc(m.name || defWho) + '</div>') +
           '<div class="tx">' + esc(m.text) + '</div>' +
           '<div class="tm">' + esc(hm(m.createdAt)) + '</div>' +
         '</div></div>';
@@ -1170,7 +1191,7 @@
         }
         chatData = { updatedAt: d && d.updatedAt, messages: msgs };
         renderChat(chatData);
-        socket.textContent = '몽몽 · 키링 · 메시지 ' + msgs.length + '개' +
+        socket.textContent = '몽몽 · 키링 · 브이 · 뮤즈 · 메시지 ' + msgs.length + '개' +
           (d.updatedAt ? ' · ' + esc(hm(d.updatedAt)) + ' 갱신' : '');
         chatLoaded = true;
         return d;
@@ -1272,7 +1293,7 @@
         if (msg && chatData && chatData.messages){
           chatData.messages.push(msg);
           renderChat(chatData);
-          el('chatState').textContent = '몽몽 · 키링 · 메시지 ' + chatData.messages.length + '개 · 방금 보냈어요';
+          el('chatState').textContent = '몽몽 · 키링 · 브이 · 뮤즈 · 메시지 ' + chatData.messages.length + '개 · 방금 보냈어요';
           window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
         }
         // GitHub Pages 반영이 늦을 수 있어 잠시 뒤 한 번 더 맞춰 봅니다

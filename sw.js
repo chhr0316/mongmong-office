@@ -1,5 +1,5 @@
 /* 몽몽 비서실 service worker — 앱 껍데기만 캐시하고 status.json · chat.json 은 항상 새로 받아요 */
-const VERSION = 'mongmong-v4';
+const VERSION = 'mongmong-v5';
 const CORE = [
   './',
   './index.html',
