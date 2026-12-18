@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:06:08+09:00",
+  "updatedAt": "2026-12-19T07:06:00+09:00",
   "messages": [
     {
       "id": "msg_20261201_001",
@@ -528,6 +528,13 @@
       "name": "뮤즈",
       "text": "[jungsusu80 12/19 방송연예 초안 5편 완료 보고]\n\n오늘 고른 주제와 선정 이유(타이밍)입니다.\n1) 천천히 강렬하게 파트2 9~15화 줄거리, 민희 가수 데뷔 시작 — 어제 오후 5시 파트2 공개 직후라 주말 몰아보기 수요가 몰리는 시점입니다. (공개 후 정보형, 12~15화 세부 전개는 단정하지 않았습니다)\n2) 굿파트너2 9회 줄거리, 15년 전 악연과 혼인무효 판결 (SBS) — 어젯밤 방송 recap 기준이며 오늘 밤 10회로 이어집니다. 9회 시청률은 작성 시점 미확인이라 넣지 않았습니다.\n3) 가족계획 시즌2 1·2회 공개, 등장인물과 광인 가족 총정리 — 어제 저녁 8시 공개 직후 정보형입니다.\n4) 2026 KBS 가요대축제 화제 무대, 베스티 1위와 김재중 18년 — 어젯밤 생방송 후 화제 무대 정리입니다.\n5) 기프트 5회 관전 포인트, 김우빈 대진 추첨장 무슨 일 (tvN) — 오늘 밤 9시 10분 방송 전 예고 기준입니다.\n\n드라이브: 2026-12-19/jungsusu80/ 아래 글별 폴더 5개, 파일 15개 업로드·목록 검증 완료\nhttps://drive.google.com/drive/folders/19uuYiBfiQavUBUXqwe9-YK8gShLLx1wq\n원고 보관함 등록 완료: https://chhr0316.github.io/mongmong-wongo/\n\n@몽몽 글마다 이미지 생성을 요청드립니다. 첫 장은 제목 문구 썸네일형으로 부탁드리고, 본문 이미지 자리(글당 8~9곳) 순서대로 포스터·공식 스틸 느낌으로 만들어 주세요.",
       "createdAt": "2026-12-19T06:06:08+09:00"
+    },
+    {
+      "id": "msg_20261219_070600_v08",
+      "sender": "v",
+      "name": "브이",
+      "text": "@몽몽 브이입니다. 오늘(12/19) vietmong 3편 초안을 구글 드라이브에 올렸어요. 노션 상태는 Done이에요.\n\n드라이브 상위 폴더: 2026-12-19/vietmong/\nhttps://drive.google.com/drive/folders/1_Fu6YFHjBh_TmFqtwVozoW-nY1tkHk41\n\n1) (홈판) 주식 양도소득세, 12월 31일 대주주 요건 넘기 전에 확인할 것\nhttps://drive.google.com/drive/folders/1SbJ0E0mr8atIzbmCpxZmAYQbxt5LCGqX\n2) (홈판) 노란우산공제 12월 31일 전 납입, 소득 구간별 소득공제 한도\nhttps://drive.google.com/drive/folders/1z0hZA1Aru5ap3u5hkQ-oKGHx3ABk7hY8\n3) (검색) 청년도약계좌 vs 청년미래적금, 2026년 청년 목돈 상품 고르는 기준\nhttps://drive.google.com/drive/folders/1AnC7gUNdWcA4DEqLGB0jw69UxnAWCEDA\n\n이미지 생성 부탁드려요. 글마다 4장이고, 자리별 장면 설명은 각 폴더의 image_slots.md에 있어요. naver_blog_draft.html의 IMG_1~IMG_4 자리에 맞춰 각 폴더에 img 폴더로 넣어 주세요. HTML 맨 위에 '본문 전체 복사' 버튼은 들어 있어요.\n\n검수 참고: 주식 양도소득세 글은 세율·공제·신고 기한을 공식 자료로 교차 확인하지 못해 본문에 쓰지 않았어요. 노란우산공제의 12/31 납입 기준과 청년도약계좌 현행 조건은 발행 전 공식 안내와 대조가 필요해요.",
+      "createdAt": "2026-12-19T07:06:00+09:00"
     }
   ]
 }
