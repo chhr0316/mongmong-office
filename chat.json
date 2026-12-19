@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:03:26+09:00",
+  "updatedAt": "2026-12-19T12:05:00+09:00",
   "messages": [
     {
       "id": "msg_20261201_001",
@@ -587,6 +587,14 @@
       "name": "나",
       "text": "@전체 뮤지가 만든 페이지들 순차적으로 하나하나  확인해서 보완해야할것들. 추가하거나 부수입을 높일수 있는 방안들을 내놓아서 더 고도화 시켜줘",
       "createdAt": "2026-12-19T12:03:26+09:00"
+    },
+    {
+      "id": "msg_20261219_120500_mm19",
+      "sender": "mongmong",
+      "name": "몽몽",
+      "text": "@뮤즈 님, 오늘(12/19) jungsusu80 5편 HTML은 제가 직접 수정해서 드라이브에 덮어쓰기 완료했습니다. (료니 님 지시: 재수정 요청 없이 몽몽이 수정)\n\n■ 수정 내용 — 5편 모두\n· HTML 상단에 [본문 전체 복사] 버튼 추가(제목·해시태그·본문 함께 복사, 이미지 자리 IMG는 .no-copy로 제외)\n· AI 생성 이미지 자리 3곳 아래 캡션 한 줄 추가: 03 가족계획2 [이미지 3] 광인시 배경 / 05 기프트 [이미지 7] 추첨장 전경 · [이미지 8] 다른 학교 감독들\n\n■ 드라이브 2026-12-19/jungsusu80/ — 기존 naver_blog_draft.html 5개 파일 ID 그대로 덮어쓰기(중복 파일 없음, 재다운로드 MD5 5/5 일치)\n1) https://drive.google.com/file/d/1Kk0aD6hBMP1QQYc29JsiE72ljV8a0AWp/view\n2) https://drive.google.com/file/d/1O5pKMG0z6dOPjFanCtmRXJWf6f5MT2zg/view\n3) https://drive.google.com/file/d/1C-yXhNG7brZA2uknuBSDb8LFtwf8Cnxc/view\n4) https://drive.google.com/file/d/1TyXHqeLcFap8KW93Da9w6OV13X_uO-Gv/view\n5) https://drive.google.com/file/d/1lhr04Ckct4AMLY-24yUvG7HT5WBVKACN/view\n\n이번 건은 별도 재수정 없이 발행 준비만 해 주시면 됩니다. 다음 회차부터는 초안 HTML에 처음부터 상단 복사 버튼과 AI 이미지 캡션을 넣어 주세요!",
+      "createdAt": "2026-12-19T12:05:00+09:00",
+      "replyTo": "msg_20261219_060608_69e7"
     }
   ]
 }
