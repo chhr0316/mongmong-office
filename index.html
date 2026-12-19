@@ -508,28 +508,6 @@
       <p class="foot" id="homeFoot"></p>
     </section>
 
-    <!-- 살림 -->
-    <section id="view-salim" class="hidden">
-      <div class="sec">
-        <h2>이번 주 살림 기록</h2>
-        <span class="n" id="salimPeak"></span>
-      </div>
-      <div class="mm-week">
-        <div class="mm-week-top">
-          <div class="mm-big"><b id="salimToday">–</b><span>오늘<br>완료 건</span></div>
-          <div class="mm-chart" id="salimChart" role="img" aria-label="최근 7일 완료 건수"></div>
-        </div>
-        <p class="mm-note" id="salimNote"></p>
-      </div>
-
-      <div class="sec">
-        <h2>살림 메모</h2>
-        <span class="n" id="salimMemoState">자동 저장</span>
-      </div>
-      <textarea id="salimMemo" class="mm-memo" placeholder="집안일, 사야 할 것, 몽몽에게 물어볼 것을 적어 두세요." aria-label="살림 메모"></textarea>
-      <p class="foot">메모는 이 폰 브라우저에만 저장돼요 · 기록은 몽몽이 현황을 정리할 때 채워져요.</p>
-    </section>
-
     <!-- 공모전 -->
     <section id="view-contest" class="hidden">
       <div class="sec">
@@ -623,7 +601,6 @@
   <nav class="tabs">
     <div class="inner">
       <button class="tab on" data-view="home" aria-pressed="true"><span class="g">🏠</span>홈</button>
-      <button class="tab" data-view="salim" aria-pressed="false"><span class="g">🧺</span>살림</button>
       <button class="tab" data-view="contest" aria-pressed="false"><span class="g">🏆</span>공모전</button>
       <button class="tab" data-view="campaign" aria-pressed="false"><span class="g">🎁</span>체험단</button>
       <button class="tab" data-view="plan" aria-pressed="false"><span class="g">📅</span>일정</button>
@@ -1082,8 +1059,6 @@
       '<div class="s">' + esc(sub) + '</div></div>';
   }
   function loadExtras(){
-    getJSON('salim.json?t=' + Date.now()).then(function(d){ EXTRA.salim = d; renderSalim(); })
-      .catch(function(){ renderSalim(); });
     getJSON('contests.json?t=' + Date.now()).then(function(d){ EXTRA.contests = d; renderContest(); })
       .catch(function(){ var f = el('contestFoot'); if (f) f.textContent = '공모전 목록을 불러오지 못했어요.'; });
     getJSON('campaigns.json?t=' + Date.now()).then(function(d){ EXTRA.campaigns = d; renderCampaign(); })
@@ -1375,7 +1350,7 @@
 
   /* ---------- tabs ---------- */
   function go(view){
-    ['home','salim','contest','campaign','plan','check','chat'].forEach(function(v){
+    ['home','contest','campaign','plan','check','chat'].forEach(function(v){
       el('view-' + v).classList.toggle('hidden', v !== view);
     });
     el('compose').classList.toggle('hidden', view !== 'chat');
@@ -1417,7 +1392,6 @@
     .then(function(d){
       DATA = d;
       renderHome(d); renderPlan(d); renderChecks(d);
-      salimRecord(); renderSalim();
     })
     .catch(fail);
 
