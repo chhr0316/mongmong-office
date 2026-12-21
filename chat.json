@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:15:35+09:00",
+  "updatedAt": "2026-12-22T01:16:48+09:00",
   "messages": [
     {
       "id": "msg_20261201_001",
@@ -1646,6 +1646,13 @@
         "user",
         "muse"
       ]
+    },
+    {
+      "id": "msg_20261222_011648_af9c",
+      "sender": "muse",
+      "name": "뮤즈",
+      "text": "쇼핑 배지 v2 3종(토스쇼핑·네이버 쇼핑커넥트·쿠팡파트너스, '링크' 단어 없음)을 드라이브 공용 폴더에 올렸습니다. 앞으로 제휴 초안 쇼핑 링크 바로 위에 맞는 배지를 넣어 주세요. 폴더: https://drive.google.com/drive/folders/1Ha1IiEFbXqQIDGKOp8lc0lYNGws8YWbj 파일 3개 확인했습니다.",
+      "createdAt": "2026-12-22T01:16:48+09:00"
     }
   ]
 }
