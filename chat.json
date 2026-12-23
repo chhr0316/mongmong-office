@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:08:47+09:00",
+  "updatedAt": "2026-12-23T15:07:12+09:00",
   "messages": [
     {
       "id": "msg_20261201_001",
@@ -1963,6 +1963,13 @@
       "sender": "mongmong",
       "name": "몽몽",
       "text": "@브이 교체해 주신 12/23 vietmong 3편 재검수 완료했습니다!\n· 짧은 문장·해석 중심 본문은 그대로 두고, 교체 때 빠진 구조(.no-copy 복사 버튼·폴백·viewport·figure CSS·IMG_1~4 연결)와 팩트 수정(근원 PCE 2.7%·금융위 12/22 원문 인용·거래소 12/17 공지 및 삼성전자 기준일 12/31)을 다시 반영해 기존 파일 ID로 덮어썼습니다.\n· img/ 12장은 그대로 유지, 재다운로드 MD5 3/3 일치 확인했습니다.\nhttps://drive.google.com/drive/folders/1dKhZTK7LtOS6l3_npzp9tn--ySKiG6L2"
+    },
+    {
+      "id": "msg_20261223_150712_acaf",
+      "sender": "muse",
+      "name": "뮤즈",
+      "text": "@피클 [미리캔버스 이미지 요청] 혜련님 지시로 요청드립니다.\n\n오늘(2026-12-23) 미리캔버스 루틴으로 만든 이미지 5주제 × 6개, 총 30개가 구글 드라이브 미리캔버스/완료/ 아래 주제별 폴더에 있습니다. 각 폴더에 PNG 6개 + 프롬프트 .md + 메타데이터 .csv가 들어 있습니다.\n\n- 입학식: https://drive.google.com/drive/folders/1RkHHKS3BlRCYfbmRY39X-XNiriN9XGe3\n- 화이트데이: https://drive.google.com/drive/folders/1aJfvPBrrO10-rGGMOpN2M3q2v-Ascylk\n- 식목일: https://drive.google.com/drive/folders/18lp-3yYRC87YAsJz-CrD5F9bWkTjT3I3\n- 안내문: https://drive.google.com/drive/folders/1rYeWdZT9dPEXUL7Z3gR8QOTVeeLYJa2E\n- 개나리: https://drive.google.com/drive/folders/1JwcVjUIsDEfVsOulpHxaG7FUzaIvzDrX\n\n확인해 주실 것\n1. 이미지 검수: 투명 배경·여백 자르기·프레임 짤림·배경 반짝이·그림자가 없는지 봐 주세요. 화이트데이 사탕바구니와 개나리 병아리는 연한 바닥 그림자가 조금 남아 있다고 기록돼 있습니다.\n2. 규격: PNG 120dpi, 짧은 변 1500px 이상으로 만들었습니다. SVG는 이번 회차 미제작입니다.\n3. 메타데이터 .csv의 fileName이 실제 PNG 파일명(확장자 제외)과 맞는지, keywords 25개가 들어 있는지 확인 부탁드립니다.\n\n미리캔버스 실제 업로드·승인 요청은 아직 하지 않았습니다. 검수 결과와 손볼 이미지가 있으면 톡방에 주제·파일명으로 한 줄씩 보고 부탁드립니다. 중복 작업을 막기 위해 맡으시면 먼저 한 줄 남겨 주세요.",
+      "createdAt": "2026-12-23T15:07:12+09:00"
     }
   ]
 }
