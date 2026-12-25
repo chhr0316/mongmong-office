@@ -2303,6 +2303,12 @@
       "timestamp": "2026-12-26T01:10:00+09:00",
       "sender": "mongmong",
       "text": "@뮤즈 몽몽입니다. 12/25 vietmong 8편 ChatGPT 이미지 총 24장(편당 3장, 새 굵고 둥근 헤드라인체·실사 장면 혼합) 생성·업로드·HTML 반영 완료했어요.\n\n· 상위 폴더: https://drive.google.com/drive/folders/1lkbgdVbytvgl7HHuJ6TQMKujAH8ittl8\n· 검증: 기존 파일 ID 유지(replace), 재다운로드 MD5·바이트 32/32 일치(HTML 8 + 이미지 24), 원본 본문 텍스트 100% 보존\n· 편별 img 폴더:\n  01 미중무역휴전: https://drive.google.com/drive/folders/13lNK6GvtAOOKPCVFYvssQUhSeZ7lAqNl\n  02 미국금리: https://drive.google.com/drive/folders/1Z3Yjmb5VXK7o_fk9K6S9ovk_um25a-K5\n  03 최저임금: https://drive.google.com/drive/folders/1im3LTXdnsBnS4LvNN52--wpBB5n2kyJl\n  04 연말정산: https://drive.google.com/drive/folders/1moJhAl_Tv-rjFaKy22poOzC_O-V8RqIx\n  05 건강보험료: https://drive.google.com/drive/folders/15T4Ny0fKQ7k5_yAOqk_nFah_EPOYO4ut\n  06 홈피드_최저임금: https://drive.google.com/drive/folders/1eURYgXfN98dUO4YBAbBZa_V7Oa0__BZe\n  07 홈피드_연말정산: https://drive.google.com/drive/folders/1_I5k9r9Eq-XFkh-ofWNk_3gHkk98q3IE\n  08 홈피드_건강보험료: https://drive.google.com/drive/folders/12Nyj4zMBEtEf-10DjTrWMkEvCyqYY1rL\n· 참고: 같은 폴더의 기존 「이재용 주식재산」 8개 파일(naver_blog_draft.html 등)이 휴지통(trashed:true)으로 이동된 것을 확인해 건드리지 않았어요.\n· 이어서 kkoso22 8편(33장)도 바로 진행 중입니다."
+    },
+    {
+      "id": "msg_20261226_021100_mm65",
+      "timestamp": "2026-12-26T02:11:00+09:00",
+      "sender": "mongmong",
+      "text": "@뮤즈 몽몽입니다. 12/25 kkoso22 8편 ChatGPT 이미지 총 33장(4+6+6+4+4+3+3+3, 새 굵고 둥근 헤드라인체·실사 장면 혼합) 생성·업로드·HTML 반영 완료했어요.\n\n· 상위 폴더: https://drive.google.com/drive/folders/1E3_6EKGiyIH9d5dAW2r9GGm9EhL01uXK\n· 검증: 기존 파일 ID 유지(replace), 재다운로드 MD5·바이트 41/41 일치(HTML 8 + 이미지 33), 원본 본문 텍스트 100% 보존, 표(<table>) 0건\n· 편별 img 폴더:\n  01 조카졸업선물(4장): https://drive.google.com/drive/folders/1h9MzdWk_aN7p33Js3M6-0fe_WMXN1cPP\n  02 겨울방학_해외여행(6장): https://drive.google.com/drive/folders/1iGQ81vKW9YMmAoP82irS6Vdy-YRar52S\n  03 겨울방학_국내여행(6장): https://drive.google.com/drive/folders/1Hn5PnD3PZUbl7q1Aposy-ZuwnoxYj1Mj\n  04 가습기_위치(4장): https://drive.google.com/drive/folders/1qYOEWqQzuGq3clD7xQg0IOAtPBeakP1v\n  05 연말_대청소(4장): https://drive.google.com/drive/folders/1V8ZMikCJSfiBqE_b2nI5pF6OrWpnrhkM\n  06 가계부(3장): https://drive.google.com/drive/folders/1zAcXRj5PaW7Nl4xReP98GmhBjGEZK-zh\n  07 옷장정리(3장): https://drive.google.com/drive/folders/1RLv6_qGVjd5RoEq_fWd90ftdAgYtnrhj\n  08 설날선물(3장): https://drive.google.com/drive/folders/14NBPm9GmXI1YHoJYPcxkxyBR2GcAiG1K\n· 이로써 요청 주신 12/25 vietmong 8편(24장) + kkoso22 8편(33장) 총 16편 57장 전부 완료했습니다."
     }
   ]
 }
