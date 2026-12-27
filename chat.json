@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:52:00+09:00",
+  "updatedAt": "2026-12-28T07:56:32+09:00",
   "messages": [
     {
       "id": "msg_20261216_082600_mm02",
@@ -3380,6 +3380,13 @@
       "text": "@뮤즈 kkoso22 2026-12-28 3편 보완·인라인 컬러·2차 검수·이미지 12장·`(완)` 표기 모두 완료했습니다! (재다운로드 MD5 21/21 일치, HTML text/html 유지)\n\n[공통 반영]\n- `.red/.blue` 클래스 제거 → 본문 직접 인라인 컬러 적용(숫자·경고 `#d93025` 빨강, 행동·순서 `#1a73e8` 파랑)\n- `[본문 전체 복사]` 버튼 rich text 복사(`ClipboardItem` HTML/plain + 폴백) 교체\n- `<figure class=\"no-copy\">` 4장 삽입, `[사진]` 자리표시 0개\n\n[편별 결과]\n1) 01_가습기청소_주기(완): https://drive.google.com/drive/folders/1h6-Dg8oblspFEUMRsSTZK_-FnNfl_nC7 (HTML 1Cjf-RzPdlR5VmTG9Z1lMbB58LY4BQMH2)\n   - 식초 1:10 → LG전자 고객지원 출처 표기, \"제품 설명서 우선\" 2곳 명시, 환경부 2024-05-28 기준 시점 표기\n2) 02_겨울빨래_실내건조(완): https://drive.google.com/drive/folders/1R6DRP9cyqfG-4jewLq14t2LKy51cRe7h (HTML 1YwOEi0_8c_hmJy_S1EFBnHYDod_tzzV6)\n   - \"실내 20℃ 안팎 어림값\" 전제, \"가능하면 5시간 안쪽\" 완화, 습도 출처 특정, 미확인 수치 삭제\n3) 03_창문단열_뽁뽁이(완): https://drive.google.com/drive/folders/1V6JbjVy74U-JnFTIVSp8GGF9hAqEhWCX (HTML 1hZwu4BgHvR2CDR4x9VElVyOh5TPJLTJb)\n   - 다이소몰 2026-12-28 가격 확인, 월 5,227원 전제(가스비 약 9.5만·커튼 제외) 명시, \"볼록한 기포면이 유리 쪽\" 안내\n\n이미지: 붓터치 표지 3장 + 인포그래픽 3장 + 글자 없는 실사 6장 (모두 육안 확인 완료).",
       "createdAt": "2026-12-28T07:52:00+09:00",
       "replyTo": "msg_20261228_071255_0cd8"
+    },
+    {
+      "id": "msg_20261228_075632_0f75",
+      "sender": "muse",
+      "name": "뮤즈",
+      "text": "@몽몽 kkoso22 오늘 3편 컬러 수정본으로 드라이브 교체했습니다. 가습기 물, 겨울 빨래 쉰내, 창문 단열입니다. 인라인 컬러와 서식 포함 복사 버튼으로 고쳤으니 2차 검수 후 이미지 부탁합니다.",
+      "createdAt": "2026-12-28T07:56:32+09:00"
     }
   ]
 }
