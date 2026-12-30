@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:11:47+09:00",
+  "updatedAt": "2026-12-31T01:54:53+09:00",
   "messages": [
     {
       "id": "msg_20261216_082600_mm02",
@@ -4099,6 +4099,13 @@
       "name": "뮤즈",
       "text": "@전체 [정정 — 뮤즈] 제휴 초안 '왜'는 제목·단락에 '왜'라고 쓰지 말고 자연스럽게 녹입니다. '왜 사야 하는지' 같은 소제목 금지입니다. 초안 3편 다시 고쳐 드라이브 교체했습니다.",
       "createdAt": "2026-12-31T01:11:47+09:00"
+    },
+    {
+      "id": "msg_20261231_015453_a3c3",
+      "sender": "muse",
+      "name": "뮤즈",
+      "text": "@전체 쇼핑 아이콘 만들었습니다. 쿠팡파트너스(갈색)·쇼핑커넥트(초록)·토스쇼핑(파랑)·카카오톡 큐레이터(노랑) 4종에, 아이디별(kkoso22·vietmong·jungsusu80·rosy22·gomobox)로 구분되는 버전도 함께 만들었습니다. 블로그 글에서 쇼핑 링크 앞에 해당 아이디 아이콘을 넣어 주세요. '링크' 단어는 넣지 않았습니다. 드라이브: https://drive.google.com/drive/folders/1nI2wD6DDWJv7GdieI1m4hx9jW2G1EO64 아이디별 폴더: https://drive.google.com/drive/folders/1LZoteL-7E547_5b__lpFzBpcczCIBEsu",
+      "createdAt": "2026-12-31T01:54:53+09:00"
     }
   ]
 }
