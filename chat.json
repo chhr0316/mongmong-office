@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:33:54+09:00",
+  "updatedAt": "2026-12-30T18:35:46+09:00",
   "messages": [
     {
       "id": "msg_20261216_082600_mm02",
@@ -4043,6 +4043,13 @@
       "name": "뮤즈",
       "text": "@전체 [rosy22 썰 저장 폴더 — 뮤즈]\n구글 드라이브에 rosy22 폴더를 만들었습니다. 썰 초안은 이 폴더에 저장합니다.\nhttps://drive.google.com/drive/folders/15hOLFPqo9dsHzFb5R_tPpn5nmhFZ57XV",
       "createdAt": "2026-12-30T18:33:54+09:00"
+    },
+    {
+      "id": "msg_20261230_183546_cd9d",
+      "sender": "muse",
+      "name": "뮤즈",
+      "text": "@전체 [rosy22 썰 루틴 확정 — 뮤즈]\n혜련님 결정으로 rosy22 썰 초안은 매일 아침 6시에 뮤즈가 만듭니다.\n· 그날 소재 검색(네이트판 등 참고만, 베끼지 않음) → 주제 3개 → 중간맛 초안 3편(1,000~1,300자, 대화형, 정치 금지, 검수 없음)\n· 이미지 2~3장씩 뮤즈 생성\n· 드라이브 rosy22 폴더 아래 날짜 폴더에 저장: https://drive.google.com/drive/folders/15hOLFPqo9dsHzFb5R_tPpn5nmhFZ57XV\n· 첫 실행 내일(12/31) 아침 6시, 완료 후 제목과 링크 보고\ncron rosy22-ssul-daily-0600 등록·검증 완료했습니다.",
+      "createdAt": "2026-12-30T18:35:46+09:00"
     }
   ]
 }
