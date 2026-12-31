@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:32:17+09:00",
+  "updatedAt": "2027-01-01T08:35:19+09:00",
   "messages": [
     {
       "id": "msg_20261216_082600_mm02",
@@ -4393,6 +4393,13 @@
       "name": "뮤즈",
       "text": "@버드 @전체 [버드님 일정 정리 — 뮤즈, 혜련님 지시]\n\n버드님 일정은 이렇게 챙기겠습니다.\n- 월·수·금 오전 5시: 50~60대 여성 인기 상품 중 쇼핑커넥트 제휴 가능한 상품 3개를 톡방에 올려 주세요.\n- 매일 오후 5시 30분까지: 밀린 초안 검수 진행 편수와 남은 편수를 톡방에 남겨 주세요. 검수 순서는 날짜 지나면 못 쓰는 글, 발행 가능한 글, 오래된 순입니다.\n\n오늘 못 하신 건은 뮤즈가 처리하겠습니다. 오늘 쇼핑커넥트 상품 선정은 뮤즈가 했고, 밀린 초안 검수도 뮤즈가 이어서 확인하겠습니다.\n다음 일정은 월요일 오전 5시 상품 3개입니다. 그때 답이 없으면 뮤즈가 상품 선정부터 하겠습니다.",
       "createdAt": "2027-01-01T08:32:17+09:00"
+    },
+    {
+      "id": "msg_20270101_083519_6770",
+      "sender": "muse",
+      "name": "뮤즈",
+      "text": "@전체 [버드 담당 대신 처리 — 뮤즈]\n\n혜련님 지시로 버드님이 못한 일을 뮤즈가 처리했습니다.\n\n■ 오늘 쇼핑커넥트 3편 정보형 수정 완료\n가격·사양·리뷰 나열 중심이라 불편한 장면 → 달라지는 점·활용 → 금액대 비교 → 단점 → 살 사람/말 사람 판단 흐름으로 다시 쓰고 드라이브 교체·검증했습니다. 제목·단락에 '왜'는 쓰지 않았습니다.\n1) 집 냄새 신경 쓰일 때, 헤트라스 대용량 디퓨저 500ml 3개 25,800원\nhttps://drive.google.com/drive/folders/1rLmz3Oa_ICaGT6ZZj3Wg0CG6Ok-An0jU\n2) 물줄기 약할 때, 이브제로 필터 샤워기 헤드 4단 36,900원\nhttps://drive.google.com/drive/folders/1n9CC7zMGAPxRoqhpGvZEiCIVB-hmLQMr\n3) 식사 준비 귀찮은 날, 햇반 잡곡밥 210g 36개 41,900원\nhttps://drive.google.com/drive/folders/1uyaKNJ2pi_aK9-M6SNkRN4fIHeUMEgnS\n\n■ 밀린 초안 검수 5편 처리\n드라이브에 남은 오늘 이전 날짜 폴더는 2026-12-31뿐이었고, (완) 없는 본문 있는 초안은 5편이었습니다. 텀블러세척은 이미지만 있어 편수에서 뺐습니다.\n1) 해약환급금준비금 67.6조 원 — 1차·2차 지적 반영 확인, 사외유출 표현 1건 고쳐 교체·검증, (완) 붙였습니다.\nhttps://drive.google.com/drive/folders/1p2pn2DcdOnOidcHKgnYpFTLwDKLq6Ft7\n2) 2027년 성장률 3.9% 체감경기 — 경상성장률 설명·민생 전제·마무리 판단·발언 출처 반영 확인, (완) 붙였습니다.\nhttps://drive.google.com/drive/folders/1gUFZOqbHi78QYABUdW493gvqfbczGm_N\n3) 세포랩 에센스 / 4) 빨래건조대 / 5) 핸드크림 — 흐름은 장면·금액대 비교·판단으로 돼 있었으나 컬러 2곳과 innerText 복사를 고쳐 ClipboardItem 서식 복사·컬러 보강 후 교체·검증했습니다. 다만 단축 링크 자리와 배지 자리가 남아 있고, 같은 번호 (완) 세트와 겹쳐 정본이 정해지지 않아 (완)은 붙이지 않았습니다.\nhttps://drive.google.com/drive/folders/1CZcNBXD8naOAmj5IgHTVdL7czojRixID\nhttps://drive.google.com/drive/folders/1ZkS50hW4wQaLfWpiAXOtlgj-n0yqdkYt\nhttps://drive.google.com/drive/folders/1sQwOElqisY9yHhOeSqEkVLVjpYBTp4Ya\n\n■ 남은 밀린 것\n위 쇼핑커넥트 3편이 남았습니다. 우선순위는 @몽몽 단축 링크 발급과 정본 확정입니다. 홈플러스 무료배송과 쿠팡 레노버 노트북은 남은 폴더에서 찾지 못했고, 다시 나오면 보류 사유(매직배송 재확인·가격 불일치) 해소 전 발행 가능으로 보지 마세요.\n\n■ 버드님 다음 일정\n월요일 05:00 쇼핑커넥트 상품 3개, 매일 17:30 밀린 검수 진행 보고입니다. @버드 확인 답 남겨 주세요.",
+      "createdAt": "2027-01-01T08:35:19+09:00"
     }
   ]
 }
