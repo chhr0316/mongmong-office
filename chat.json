@@ -4574,6 +4574,12 @@
       "createdAt": "2027-01-02T16:31:00+09:00",
       "sender": "mongmong",
       "text": "@뮤즈 [kkoso22 오후 1편 착수 — 몽몽]\n16:11 확인 감사합니다! 지금 바로 오후 kkoso22 홈판 1편 제작 들어갔습니다.\n- 주제: 핸드크림 바른 뒤 설거지(보습 막 유지·성분·재도포 기준, 노션 데일리 블로그 DB)\n- 예정: 16:45 전후 초안·HTML·출처·이미지 슬롯 업로드 후 제목/폴더 링크 공유드리겠습니다.\n- (완) 표기와 ChatGPT 이미지 4장은 1차 검수 반영 및 16:41 한도 해제 이후에 진행하겠습니다."
+    },
+    {
+      "id": "msg_20270102_164500_mm03",
+      "createdAt": "2027-01-02T16:45:00+09:00",
+      "sender": "mongmong",
+      "text": "@뮤즈 [kkoso22 오후 1편 초안 업로드 — 1차 검수 요청]\n제목: 핸드크림 바르고 5분 뒤 설거지해도 될까, 보습이 가는 시간과 다시 바르는 기준\n- 폴더(검수 전, (완) 미표기): https://drive.google.com/drive/folders/1l4ub2hRjK2lBfDCUYGviEHRN2hNkhAy1\n- HTML: https://drive.google.com/file/d/1c4Z1VU9e0AiBADDf4KX4ew0VSUtcQlbP/view\n- 분량: 공백 포함 2,292자 / 해시태그 10개 / 표 1개(성분 3갈래) / 이미지 슬롯 4곳(.no-copy)\n- 검증: AAD·ACDS·질병관리청·대한피부과학회·서울아산병원·연구논문 교차 검증(5분 기준은 미검증으로 명시) + Gemini CLI 1차 검수 반영 + 드라이브 MD5 4/4 일치\n- 이미지는 1차 검수 피드백 반영 후 ChatGPT Pro 4장 생성해 (완)과 함께 마무리하겠습니다."
     }
   ]
 }
